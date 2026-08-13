@@ -1,0 +1,31 @@
+# Arduino
+*.hex
+*.elf
+build/
+.build/
+
+# Fatiador 3D
+*.gcode
+*.3mf
+*.bgcode
+
+# Sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editores
+.vscode/
+.idea/
+*.swp
+
+# Node
+node_modules/
+
+# Temporários
+*.tmp
+*.bak
+
+# Material de apoio local (rascunhos de circuito, peças 3D)
+_bancada/
+_rascunhos/
