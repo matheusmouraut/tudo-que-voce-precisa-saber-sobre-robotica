@@ -17,6 +17,7 @@ projetos acontecem.
 | Entender eletrônica do zero | [Fundamentos](fundamentos/) |
 | Saber como usar um componente específico | [Componentes](componentes/) |
 | Aprender a programar o Arduino | [Programação](programacao/) |
+| Desenhar dados numa tela | [Processing](programacao/processing.md) |
 | Consultar uma pinagem ou resolver um erro | [Referência](referencia/) |
 
 ---
@@ -56,6 +57,7 @@ limites reais e o que costuma dar errado.
 - [Entrada e saída digital](programacao/entrada-e-saida-digital.md)
 - [Leitura analógica e PWM](programacao/analogico-e-pwm.md)
 - [Comunicação serial](programacao/serial.md)
+- [Processing](programacao/processing.md)
 
 ## Referência
 
